@@ -1,0 +1,19 @@
+[package]
+name = "capy"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Capy - multi-agent AI coding harness scaffold"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+clap = { version = "4", features = ["derive"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "blocking"] }
+walkdir = "2"
+toml = "0.8"
+
+[dev-dependencies]
+pretty_assertions = "1"
